@@ -93,3 +93,6 @@ print(f"Churn probability: {proba:.4f} --> Exited prediction: {prediction}")
 * **Joblib**
 * **streamlit**
 
+## 🚀 Live Web App
+Try the interactive churn predictor directly in your browser:  
+👉 **[Launch Bank Customer Churn Predictor](https://streamlit.app)**
