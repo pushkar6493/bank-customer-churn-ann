@@ -91,3 +91,5 @@ print(f"Churn probability: {proba:.4f} --> Exited prediction: {prediction}")
 * **Scikit-Learn** (`LabelEncoder`, `OneHotEncoder`, `ColumnTransformer`, `StandardScaler`, `compute_class_weight`)
 * **Pandas & NumPy**
 * **Joblib**
+* **streamlit**
+
